@@ -1,11 +1,8 @@
 .git
-.env
-.env.*
-!.env.example
+.venv
 __pycache__
 *.pyc
-.venv
-venv
-media
+.env
 data
-*.sqlite3
+media
+staticfiles
